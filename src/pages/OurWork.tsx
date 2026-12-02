@@ -23,46 +23,6 @@ const projects = [
     description:
       "A charming lifestyle and retail storefront built to showcase products with warmth and character — designed to turn browsing visitors into repeat customers.",
   },
-  {
-    title: "PawGap Pets Yoga",
-    url: "https://pawgapetsyoga.com/",
-    preview: "/pawga-preview.png",
-    category: "Wellness & Lifestyle",
-    categoryStyle: "bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border-emerald-400/20",
-    accentHover: "hover:border-emerald-400/30",
-    description:
-      "A modern digital platform for a yoga studio specialising in pet wellness. Clean UX, strong brand identity, and an experience built to convert visitors into loyal clients.",
-  },
-  {
-    title: "Hands Printer Technology",
-    url: "https://handsprintertechnology.com/",
-    preview: "/hands-preview.png",
-    category: "Technology & Business",
-    categoryStyle: "bg-blue-500/10 text-blue-600 dark:text-blue-400 border-blue-400/20",
-    accentHover: "hover:border-blue-400/30",
-    description:
-      "Professional business platform showcasing industrial printing solutions — engineered to drive credibility, improve lead generation, and communicate technical expertise.",
-  },
-  {
-    title: "Memora Holidays",
-    url: "https://memoraholidays.in/",
-    preview: "/memora-preview.png",
-    category: "Travel & Tourism",
-    categoryStyle: "bg-amber-500/10 text-amber-600 dark:text-amber-400 border-amber-400/20",
-    accentHover: "hover:border-amber-400/30",
-    description:
-      "Premium travel platform designed to inspire destination discovery, showcase curated holiday packages, and build lasting trust with modern travellers across India.",
-  },
-  {
-    title: "MSK & R",
-    url: "https://mskandr.com/",
-    preview: "/mskandr-preview.png",
-    category: "Corporate & Consulting",
-    categoryStyle: "bg-violet-500/10 text-violet-600 dark:text-violet-400 border-violet-400/20",
-    accentHover: "hover:border-violet-400/30",
-    description:
-      "Corporate digital presence engineered to communicate professional authority, strengthen brand positioning, and support client acquisition for a consulting business.",
-  },
 ];
 
 const OurWork = () => {
