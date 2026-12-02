@@ -262,6 +262,46 @@ export const whyChoose: { icon: LucideIcon; title: string; text: string }[] = [
   { icon: Briefcase, title: "Career-Focused Training", text: "Skills that carry into your career." },
 ];
 
+/* ── Testimonials (provided by CodeNestLabs clients) ──────── */
+export interface Testimonial {
+  name: string;
+  designation?: string;
+  quote: string[];
+}
+
+export const testimonials: Testimonial[] = [
+  {
+    name: "Subodh Khatkar",
+    designation: "PhD Scholar, Civil Engineering",
+    quote: [
+      "I came in contact with CodeNestLabs through social media. I am pursuing my PhD in Civil Engineering at a reputed university. I approached CodeNestLabs for research assistance, academic guidance, and publication support.",
+      "It is a great pleasure to receive such an immediate and positive response from their team. I have no hesitation in saying that they are extremely helpful, professional, and have a wonderful understanding of the needs and challenges faced by research scholars.",
+      "Their team provided valuable support throughout my research journey, particularly in research development, technical assistance, and publication-related guidance for an international journal indexed in Scopus.",
+      "I am highly impressed by their professionalism, knowledge, dedication, and commitment to delivering quality services. Thank you, CodeNestLabs, for your excellent support. Wishing you continued growth and great success!",
+    ],
+  },
+  {
+    name: "Krishnam Rama Gangi Reddy",
+    designation: "PhD Scholar",
+    quote: [
+      "Code Nest has provided excellent support throughout my PhD research journey. Their team has been extremely helpful, supportive, and professional. They guided me whenever I faced difficulties in my research work and provided timely solutions to my requirements.",
+      "I really appreciate their technical knowledge, dedication, and quick response. Their support made several challenging research tasks much easier for me. I am very satisfied with their service and the quality of their work.",
+      "I sincerely thank the entire Code Nest team for their valuable support and guidance. I highly recommend Code Nest to research scholars and PhD students who need reliable research assistance.",
+    ],
+  },
+  {
+    name: "G. Vivek Sai",
+    quote: [
+      "Your guidance and support have helped me a lot in my research journey. I learned many new things about research and paper writing. You made the research process easier to understand. Thank you for your continuous support and encouragement.",
+    ],
+  },
+  {
+    name: "Vikash Dangi",
+    designation: "M.Tech Student (Data Analytics)",
+    quote: ["I'm extremely satisfied with the research support provided by the team."],
+  },
+];
+
 /* ── Section 7: Enquiry form options ──────────────────────── */
 export const qualificationOptions = ["B.Tech", "M.Tech", "PhD", "Other"];
 

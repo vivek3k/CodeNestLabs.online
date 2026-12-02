@@ -9,6 +9,7 @@ import {
   Search,
   SearchCheck,
   Send,
+  Quote,
   TrendingUp,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -27,6 +28,7 @@ import {
   researchServices,
   trainingHighlights,
   trainingPrograms,
+  testimonials,
   whyChoose,
 } from "@/components/research/data";
 import { useDocumentMeta } from "@/hooks/use-document-meta";
@@ -444,8 +446,58 @@ const ResearchAcademicAssistance = () => {
         </div>
       </section>
 
+      {/* ── Testimonials ─────────────────────────────────────── */}
+      <section id="testimonials" aria-labelledby="ra-testimonials-title" className="scroll-mt-20 py-14 md:py-20">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <Reveal className="text-center mb-10">
+            <span className="badge-primary mb-3 inline-flex">
+              <Quote className="w-3 h-3" />
+              Testimonials
+            </span>
+            <h2 id="ra-testimonials-title" className="section-title text-foreground mb-2">
+              What Our Scholars Say
+            </h2>
+            <p className="section-subtitle mx-auto">
+              Feedback from students and research scholars we've supported.
+            </p>
+          </Reveal>
+
+          <div className="md:columns-2 gap-5">
+            {testimonials.map(({ name, designation, quote }, i) => (
+              <Reveal key={name} delay={(i % 2) * 80} className="break-inside-avoid mb-5">
+                <figure className="tech-card p-6 sm:p-7">
+                  <Quote className="w-7 h-7 text-primary/25 mb-3" aria-hidden="true" />
+                  <blockquote className="space-y-3 text-sm text-foreground/80 leading-relaxed">
+                    {quote.map((para) => (
+                      <p key={para.slice(0, 24)}>{para}</p>
+                    ))}
+                  </blockquote>
+                  <figcaption className="flex items-center gap-3 mt-5 pt-5 border-t border-border">
+                    <span
+                      aria-hidden="true"
+                      className="w-10 h-10 rounded-full bg-primary/10 text-primary text-sm font-semibold flex items-center justify-center flex-shrink-0"
+                    >
+                      {name
+                        .split(" ")
+                        .filter((w) => !w.endsWith("."))
+                        .slice(0, 2)
+                        .map((w) => w[0])
+                        .join("")}
+                    </span>
+                    <div>
+                      <p className="text-sm font-semibold text-foreground">{name}</p>
+                      {designation && <p className="text-xs text-muted-foreground">{designation}</p>}
+                    </div>
+                  </figcaption>
+                </figure>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* ── 7. Enquiry ───────────────────────────────────────── */}
-      <section id="enquiry" aria-labelledby="ra-enquiry-title" className="scroll-mt-20 py-14 md:py-20">
+      <section id="enquiry" aria-labelledby="ra-enquiry-title" className="scroll-mt-20 py-14 md:py-20 bg-secondary/60 dark:bg-muted/20">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-5 gap-8 lg:gap-12 items-start">
           <Reveal className="lg:col-span-2 lg:sticky lg:top-24">
             <span className="badge-primary mb-4 inline-flex">
