@@ -16,6 +16,7 @@ import Contact from "./pages/Contact";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
 import TermsConditions from "./pages/TermsConditions";
 import Careers from "./pages/Careers";
+import ResearchAcademicAssistance from "./pages/ResearchAcademicAssistance";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -36,6 +37,7 @@ const AppContent = () => {
           <Route path="/privacy" element={<PrivacyPolicy />} />
           <Route path="/terms" element={<TermsConditions />} />
           <Route path="/careers" element={<Careers />} />
+          <Route path="/research-academic-assistance" element={<ResearchAcademicAssistance />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </div>

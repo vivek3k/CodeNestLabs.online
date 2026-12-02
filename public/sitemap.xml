@@ -33,6 +33,12 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
+    <loc>https://codenestlabs.in/research-academic-assistance</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
     <loc>https://codenestlabs.in/contact</loc>
     <lastmod>2026-08-25</lastmod>
     <priority>0.7</priority>
@@ -79,6 +85,12 @@
   <url>
     <loc>https://codenestlabs.online/careers</loc>
     <lastmod>2026-08-25</lastmod>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://codenestlabs.online/research-academic-assistance</loc>
+    <lastmod>2026-12-02</lastmod>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
   </url>

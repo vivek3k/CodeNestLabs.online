@@ -28,6 +28,7 @@ const Footer = () => {
   const quickLinks = [
     { name: "Home", path: "/home" },
     { name: "Services", path: "/services" },
+    { name: "Research & Academic Assistance", path: "/research-academic-assistance" },
     { name: "Request Project", path: "/request" },
     { name: "Careers", path: "/careers" },
     { name: "Contact", path: "/contact" },

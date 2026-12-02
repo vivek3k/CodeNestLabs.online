@@ -10,6 +10,7 @@ const navLinks = [
   { name: "Home", path: "/home" },
   { name: "Services", path: "/services" },
   { name: "Our Work", path: "/our-work" },
+  { name: "Research & Academic Assistance", path: "/research-academic-assistance" },
   { name: "Request Project", path: "/request" },
   { name: "Careers", path: "/careers" },
   { name: "Contact", path: "/contact" },
@@ -59,7 +60,7 @@ const Navbar = () => {
                 key={link.path}
                 to={link.path}
                 className={cn(
-                  "px-3.5 py-2 rounded-lg text-sm font-medium transition-all duration-200",
+                  "px-2.5 xl:px-3.5 py-2 rounded-lg text-[13px] xl:text-sm font-medium whitespace-nowrap transition-all duration-200",
                   location.pathname === link.path
                     ? "bg-primary/10 text-primary"
                     : "text-muted-foreground hover:text-foreground hover:bg-muted/60"
